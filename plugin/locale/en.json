@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agent Notifier — agent status notifications",
+    "description": "Folds DeepSeek Harness agent activity into a status and publishes it over local IPC to notifierd, the standalone daemon that drives the Agent Notifier status light. Each agent can have its own theme colour and slot, with four built-in colour combinations (brand, neon, pastel, contrast) covering common coding agents. Idle, busy, done, error, question and approval states each get a distinct visual cue. Install notifierd as a login service with `notifierd.py install`; the plugin is only an IPC producer and never accesses the device directly."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agent Notifier — 智能体状态通知",
+    "description": "把 DSH 智能体的状态汇总后，通过本地 IPC 发给独立运行的 notifierd 守护进程，由它驱动状态灯。每个 Agent 可以有自己的主题色和槽位，内置品牌色、霓虹、柔和、高对比四套配色；空闲、忙碌、完成、出错、等待授权与等待回答都有对应的视觉提示。notifierd 可用 `notifierd.py install` 装成登录自启的独立服务；插件只作为 IPC 生产者，不直接访问设备。"
+  }
+}

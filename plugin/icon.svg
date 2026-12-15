@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="agentNotifierColors" x1="10" y1="8" x2="26" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2b45f"/>
+      <stop offset="0.5" stop-color="#6cc58a"/>
+      <stop offset="1" stop-color="#5aa7e8"/>
+    </linearGradient>
+  </defs>
+  <!-- Three independent agent signals, sharing one status palette. -->
+  <circle cx="18" cy="11.3" r="5.4" fill="#f2b45f"/>
+  <circle cx="11.4" cy="23.5" r="5.4" fill="#6cc58a"/>
+  <circle cx="24.6" cy="23.5" r="5.4" fill="#5aa7e8"/>
+  <circle cx="18" cy="19.1" r="2.1" fill="url(#agentNotifierColors)"/>
+</svg>

@@ -1,0 +1,3 @@
+- insert:
+    - id: agent-notifier
+      name: '@local/agent-notifier'
